@@ -1,6 +1,6 @@
 # PR-STATUS — généré par pr-watch.yml
 
-Dernière mise à jour: 2026-12-20T12:30Z — run 50625354866
+Dernière mise à jour: 2026-12-20T21:42Z — run 50683816226
 
 ## PRs ouvertes (auteur parweb, repos externes)
 
