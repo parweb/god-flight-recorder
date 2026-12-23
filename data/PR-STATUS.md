@@ -1,13 +1,12 @@
 # PR-STATUS — généré par pr-watch.yml
 
-Dernière mise à jour: 2026-12-23T13:57Z — run 51349669274
+Dernière mise à jour: 2026-12-23T23:08Z — run 51460248532
 
 ## PRs ouvertes (auteur parweb, repos externes)
 
 | PR | titre | maj |
 |---|---|---|
 | [punkpeye/awesome-mcp-servers#10875](https://github.com/punkpeye/awesome-mcp-servers/pull/10875) | Add parweb/mcp-ai-slop-checker to Other Tools and Integrations 🤖🤖🤖 | 2026-11-24T11:34:17Z |
-| [eudk/awesome-ai-tools#463](https://github.com/eudk/awesome-ai-tools/pull/463) | Add two offline AI-writing checkers to Additional AI and Productivity  | 2026-07-30T14:39:26Z |
 | [wedow/ticket#1](https://github.com/wedow/ticket/pull/1) | feat: Add shell completion support for Bash and Zsh | 2026-07-25T15:20:19Z |
 | [ninjasort/awesome-marketing#56](https://github.com/ninjasort/awesome-marketing/pull/56) | Add two free copy-checking tools to Landing Pages and Writing Tools | 2026-07-25T02:49:29Z |
 | [eibrahim/landing-pages-resources#16](https://github.com/eibrahim/landing-pages-resources/pull/16) | Add Landing Copy Grader to User Experience, Testing, and Optimization  | 2026-07-25T02:47:31Z |
@@ -23,6 +22,7 @@ Dernière mise à jour: 2026-12-23T13:57Z — run 51349669274
 
 | PR | état | titre |
 |---|---|---|
+| [eudk/awesome-ai-tools#463](https://github.com/eudk/awesome-ai-tools/pull/463) | closed | Add two offline AI-writing checkers to Additional AI and Productivity  |
 
 ## Commentaires récents sur nos PRs ouvertes (réponse requise ?)
 
