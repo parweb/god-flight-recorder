@@ -1,11 +1,11 @@
 {
-  "ts": "2026-12-25T05:45:21Z",
+  "ts": "2026-12-25T13:32:23Z",
   "repos": {
     "parweb/mcp-ai-slop-checker": {
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "watchers": 0,
-      "issues": 0
+      "issues": 1
     },
     "parweb/landing-copy-grader": {
       "stars": 0,
