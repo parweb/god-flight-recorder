@@ -1,6 +1,6 @@
 # PR-STATUS — généré par pr-watch.yml
 
-Dernière mise à jour: 2026-12-29T20:04Z — run 52602901102
+Dernière mise à jour: 2026-12-30T06:42Z — run 52696785229
 
 ## PRs ouvertes (auteur parweb, repos externes)
 
@@ -22,7 +22,6 @@ Dernière mise à jour: 2026-12-29T20:04Z — run 52602901102
 
 | PR | état | titre |
 |---|---|---|
-| [eudk/awesome-ai-tools#463](https://github.com/eudk/awesome-ai-tools/pull/463) | closed | Add two offline AI-writing checkers to Additional AI and Productivity  |
 
 ## Commentaires récents sur nos PRs ouvertes (réponse requise ?)
 
